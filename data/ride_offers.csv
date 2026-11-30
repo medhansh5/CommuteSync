@@ -1,0 +1,9 @@
+ride_id,driver_id,direction,corridor_name,waypoints,departure_time,distance_km,fare_per_seat,seats_left
+RD01,D01,TO_CAMPUS,Vasundhara/Indirapuram,Vasundhara -> Indirapuram -> Noida Sec-62 -> Bennett University,08:00,36.0,140.0,2
+RD02,D02,TO_CAMPUS,Noida Sec-62/121,Noida Sec-62 -> Noida Sec-121 -> Pari Chowk -> Bennett University,08:50,28.5,110.0,2
+RD03,D03,TO_CAMPUS,Pari Chowk Last-Mile,Pari Chowk -> Depot Metro -> Bennett University,09:50,6.5,25.0,2
+RD04,D04,TO_CAMPUS,South/East Delhi,Kalkaji -> Mayur Vihar Phase 1 -> Noida Sec-18 -> Bennett University,08:15,40.0,160.0,1
+RD05,D05,FROM_CAMPUS,Noida Sec-62/121,Bennett University -> Pari Chowk -> Noida Sec-121 -> Noida Sec-62,16:30,28.5,75.0,1
+RD06,D06,TO_CAMPUS,Pari Chowk Last-Mile,Pari Chowk -> Depot Metro -> Bennett University,09:55,4.5,20.0,1
+RD07,D01,FROM_CAMPUS,Vasundhara/Indirapuram,Bennett University -> Noida Sec-62 -> Indirapuram -> Vasundhara,17:30,36.0,140.0,2
+RD08,D03,FROM_CAMPUS,Pari Chowk Last-Mile,Bennett University -> Depot Metro -> Pari Chowk,17:20,6.5,25.0,0

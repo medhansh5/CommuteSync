@@ -1,0 +1,13 @@
+user_id,role,name,enrollment_no,home_sector,phone,vehicle_type,vehicle_model,total_seats,available_seats,base_fuel_cost_per_km,helmet_available,preferred_direction,target_time,max_buffer_mins,needs_helmet
+D01,Driver,Medhansh Kabadwal,S26CSEU3039,Indirapuram,9810112233,Car,Hyundai i20,3,2,6.5,False,,,,
+D02,Driver,Mohit Kumar,S26CSEU3145,Noida Sec-62,9810223344,Car,Maruti Baleno,3,2,6.0,False,,,,
+D03,Driver,Shaurya Gautam,S26CSEU3625,Pari Chowk,9810334455,Auto-Share,Piaggio Ape E-Auto,3,2,4.0,False,,,,
+D04,Driver,Nandini Raj,S26CSEU3072,Mayur Vihar Phase 1,9810445566,Car,Tata Nexon,3,1,7.0,False,,,,
+D05,Driver,Aarav Sharma,S26CSEU3182,Noida Sec-121,9810556677,Bike,Royal Enfield Classic 350,1,1,3.0,True,,,,
+D06,Driver,Karan Mehta,S26CSEU3240,Depot Metro,9810667788,Bike,Honda Hornet 2.0,1,1,2.8,False,,,,
+R01,Rider,Ananya Gupta,S26CSEU3012,Vasundhara,9871112201,,,,,,,TO_CAMPUS,08:15,30,False
+R02,Rider,Priya Nair,S26CSEU3054,Noida Sec-62,9871112202,,,,,,,TO_CAMPUS,09:00,25,False
+R03,Rider,Vivaan Malhotra,S26CSEU3108,Pari Chowk,9871112203,,,,,,,TO_CAMPUS,09:45,20,False
+R04,Rider,Ishita Bansal,S26CSEU3199,Mayur Vihar Phase 1,9871112204,,,,,,,TO_CAMPUS,08:30,30,False
+R05,Rider,Aditya Joshi,S26CSEU3275,Noida Sec-121,9871112205,,,,,,,FROM_CAMPUS,16:40,30,True
+R06,Rider,Sneha Kapoor,S26CSEU3310,Depot Metro,9871112206,,,,,,,TO_CAMPUS,10:00,20,True

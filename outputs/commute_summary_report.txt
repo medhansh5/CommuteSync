@@ -1,0 +1,48 @@
+======================================================================
+       COMMUTESYNC - CAMPUS COMMUTE & SUSTAINABILITY SUMMARY REPORT   
+       Bennett University, Greater Noida | 2026CSAE100                
+======================================================================
+Total Completed Matches : 8
+Average Match Score     : 85.33 / 100
+Total Commuter Savings  : INR 2441.00
+Total CO2 Reduced       : 35.07 kg
+----------------------------------------------------------------------
+PER-CORRIDOR BREAKDOWN:
+
+Corridor: Vasundhara/Indirapuram
+  - Active Rides       : 2
+  - Completed Matches  : 3
+  - Avg Solo Fare      : INR 534.00
+  - Avg Shared Fare    : INR 140.00
+  - Total Money Saved  : INR 1182.00
+  - Total CO2 Reduced  : 19.44 kg
+  - Peak Time Window   : 17:30
+
+Corridor: Noida Sec-62/121
+  - Active Rides       : 2
+  - Completed Matches  : 2
+  - Avg Solo Fare      : INR 429.00
+  - Avg Shared Fare    : INR 92.50
+  - Total Money Saved  : INR 673.00
+  - Total CO2 Reduced  : 7.12 kg
+  - Peak Time Window   : 16:30
+
+Corridor: Pari Chowk Last-Mile
+  - Active Rides       : 3
+  - Completed Matches  : 2
+  - Avg Solo Fare      : INR 103.00
+  - Avg Shared Fare    : INR 25.00
+  - Total Money Saved  : INR 156.00
+  - Total CO2 Reduced  : 1.30 kg
+  - Peak Time Window   : 17:20
+
+Corridor: South/East Delhi
+  - Active Rides       : 1
+  - Completed Matches  : 1
+  - Avg Solo Fare      : INR 590.00
+  - Avg Shared Fare    : INR 160.00
+  - Total Money Saved  : INR 430.00
+  - Total CO2 Reduced  : 7.20 kg
+  - Peak Time Window   : 08:15
+
+======================================================================

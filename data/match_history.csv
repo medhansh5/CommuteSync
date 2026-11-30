@@ -1,0 +1,9 @@
+match_id,rider_id,ride_id,compatibility_score,shared_waypoints,cost_per_head,solo_fare_estimate,money_saved,co2_saved_kg
+M001,R01,RD01,84.50,Bennett University|Vasundhara,140.0,534.0,394.0,6.48
+M002,R02,RD02,91.20,Bennett University|Noida Sec-62,110.0,429.0,319.0,5.13
+M003,R03,RD03,88.75,Bennett University|Pari Chowk,25.0,103.0,78.0,0.65
+M004,R04,RD04,82.40,Bennett University|Mayur Vihar Phase 1,160.0,590.0,430.0,7.20
+M005,R05,RD05,89.60,Bennett University|Noida Sec-121,75.0,429.0,354.0,1.995
+M006,R01,RD07,80.10,Bennett University|Vasundhara,140.0,534.0,394.0,6.48
+M007,R03,RD08,86.30,Bennett University|Pari Chowk,25.0,103.0,78.0,0.65
+M008,R02,RD01,79.80,Bennett University|Noida Sec-62,140.0,534.0,394.0,6.48

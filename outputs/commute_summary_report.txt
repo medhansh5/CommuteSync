@@ -1,6 +1,9 @@
 ======================================================================
        COMMUTESYNC - CAMPUS COMMUTE & SUSTAINABILITY SUMMARY REPORT   
        Bennett University, Greater Noida | 2026CSAE100                
+       Batch: B107 | Section: S54 | Academic Year: 2026-27            
+       Team: Medhansh Kabadwal (S26CSEU3039), Mohit Kumar (S26CSEU3145),
+             Shaurya Gautam (S26CSEU3625), Nandini Raj (S26CSEU3072)  
 ======================================================================
 Total Completed Matches : 8
 Average Match Score     : 85.33 / 100
@@ -16,7 +19,7 @@ Corridor: Vasundhara/Indirapuram
   - Avg Shared Fare    : INR 140.00
   - Total Money Saved  : INR 1182.00
   - Total CO2 Reduced  : 19.44 kg
-  - Peak Time Window   : 17:30
+  - Peak Time Window   : 08:00
 
 Corridor: Noida Sec-62/121
   - Active Rides       : 2
@@ -25,7 +28,7 @@ Corridor: Noida Sec-62/121
   - Avg Shared Fare    : INR 92.50
   - Total Money Saved  : INR 673.00
   - Total CO2 Reduced  : 7.12 kg
-  - Peak Time Window   : 16:30
+  - Peak Time Window   : 08:50
 
 Corridor: Pari Chowk Last-Mile
   - Active Rides       : 3
@@ -34,7 +37,7 @@ Corridor: Pari Chowk Last-Mile
   - Avg Shared Fare    : INR 25.00
   - Total Money Saved  : INR 156.00
   - Total CO2 Reduced  : 1.30 kg
-  - Peak Time Window   : 17:20
+  - Peak Time Window   : 09:55
 
 Corridor: South/East Delhi
   - Active Rides       : 1

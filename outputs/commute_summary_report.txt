@@ -3,7 +3,8 @@
        Bennett University, Greater Noida | 2026CSAE100                
        Batch: B107 | Section: S54 | Academic Year: 2026-27            
        Team: Medhansh Kabadwal (S26CSEU3039), Mohit Kumar (S26CSEU3145),
-             Shaurya Gautam (S26CSEU3625), Nandini Raj (S26CSEU3072)  
+             Shaurya Gautam (S26CSEU3625), Nandini Raj (S26CSEU3072),   
+             Aarush K Vats (S26CSEU3086)                                
 ======================================================================
 Total Completed Matches : 8
 Average Match Score     : 85.33 / 100
@@ -19,7 +20,7 @@ Corridor: Vasundhara/Indirapuram
   - Avg Shared Fare    : INR 140.00
   - Total Money Saved  : INR 1182.00
   - Total CO2 Reduced  : 19.44 kg
-  - Peak Time Window   : 08:00
+  - Peak Time Window   : 17:30
 
 Corridor: Noida Sec-62/121
   - Active Rides       : 2

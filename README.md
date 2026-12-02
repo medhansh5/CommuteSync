@@ -7,10 +7,11 @@
 ## Team Members
 | S. No. | Name | Enrollment No. | Primary Responsibility |
 | :--- | :--- | :--- | :--- |
-| 1 | **Medhansh Kabadwal** | `S26CSEU3039` | Core Matching Engine (`matcher.py`), OOP Architecture (`models.py`) & Exception Handling |
-| 2 | **Mohit Kumar** | `S26CSEU3145` | CSV Persistence Layer (`storage.py`), CLI Workflow (`main.py`) & Input Validation |
-| 3 | **Shaurya Gautam** | `S26CSEU3625` | Cost/Carbon Calculator & Matplotlib Data Interpretation (`analytics.py`, EL Activity 7) |
-| 4 | **Nandini Raj** | `S26CSEU3072` | Decision Tree & Flowchart Design (EL Activity 5), Automated Unit Testing (`test_commutesync.py`) & Documentation |
+| 1 | **Medhansh Kabadwal** | `S26CSEU3039` | OOP Architecture (`models.py`, EL 6), Core Matching Engine (`matcher.py`) & Exception Handling |
+| 2 | **Mohit Kumar** | `S26CSEU3145` | CSV Persistence Layer (`storage.py`), CLI Workflow (`main.py`) & Card Sorting (`EL 4`) |
+| 3 | **Shaurya Gautam** | `S26CSEU3625` | Cost/Carbon Calculator & Matplotlib Data Interpretation (`analytics.py`, EL 7) |
+| 4 | **Nandini Raj** | `S26CSEU3072` | Problem Decomposition (`EL 3`), 5-Level Decision Tree & Flowcharts (`EL 5`) |
+| 5 | **Aarush K Vats** | `S26CSEU3086` | Automated Unit Test Suite (`test_commutesync.py`), Boundary/Safety Verification & Report Compilation |
 
 ---
 

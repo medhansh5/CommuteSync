@@ -7,10 +7,11 @@
 
 | S. No. | Team Member Name | Enrollment Number | Role |
 | :--- | :--- | :--- | :--- |
-| 1 | **Medhansh Kabadwal** | `S26CSEU3039` | Core Matching Engine (`matcher.py`), OOP Architecture (`models.py`) & Exception Handling |
-| 2 | **Mohit Kumar** | `S26CSEU3145` | CSV Persistence Layer (`storage.py`), CLI Workflow (`main.py`) & Input Validation |
-| 3 | **Shaurya Gautam** | `S26CSEU3625` | Cost/Carbon Calculator & Matplotlib Data Interpretation (`analytics.py`, EL Activity 7) |
-| 4 | **Nandini Raj** | `S26CSEU3072` | Decision Tree & Flowchart Design (EL Activity 5), Automated Unit Testing (`test_commutesync.py`) & Documentation |
+| 1 | **Medhansh Kabadwal** | `S26CSEU3039` | OOP Architecture (`models.py`, EL 6), Core Matching Engine (`matcher.py`) & Exception Handling |
+| 2 | **Mohit Kumar** | `S26CSEU3145` | CSV Persistence Layer (`storage.py`), CLI Workflow (`main.py`) & Card Sorting (`EL 4`) |
+| 3 | **Shaurya Gautam** | `S26CSEU3625` | Cost/Carbon Calculator & Matplotlib Data Interpretation (`analytics.py`, EL 7) |
+| 4 | **Nandini Raj** | `S26CSEU3072` | Problem Decomposition (`EL 3`), 5-Level Decision Tree & Flowcharts (`EL 5`) |
+| 5 | **Aarush K Vats** | `S26CSEU3086` | Automated Unit Test Suite (`test_commutesync.py`), Boundary/Safety Verification & Report Compilation |
 
 ---
 
@@ -297,10 +298,11 @@ Total CO2 Reduced       : 35.07 kg
 
 | Team Member | Enrollment No. | Specific Contributions |
 | :--- | :--- | :--- |
-| **Medhansh Kabadwal** | `S26CSEU3039` | Core Matching Engine (`matcher.py`), OOP Architecture (`models.py`), 5-level compatibility scoring, and `try-except` exception handling. |
-| **Mohit Kumar** | `S26CSEU3145` | CSV Persistence Layer (`storage.py`), realistic NCR day-scholar & ride datasets (`data/*.csv`), CLI Workflow (`main.py`), and input validation. |
-| **Shaurya Gautam** | `S26CSEU3625` | Cost/Carbon Calculator & Matplotlib Data Interpretation (`analytics.py`, EL Activity 7), corridor summary statistics, and chart generation. |
-| **Nandini Raj** | `S26CSEU3072` | Decision Tree & Flowchart Design (EL Activity 5), Automated Unit Testing (`test_commutesync.py`), boundary/safety test cases, and project documentation. |
+| **Medhansh Kabadwal** | `S26CSEU3039` | OOP Architecture (`models.py`, EL 6), Core Matching Engine (`matcher.py`), 5-level compatibility scoring, and `try-except` exception handling. |
+| **Mohit Kumar** | `S26CSEU3145` | CSV Persistence Layer (`storage.py`), realistic NCR day-scholar & ride datasets (`data/*.csv`), CLI Workflow (`main.py`), and Card Sorting (`EL 4`). |
+| **Shaurya Gautam** | `S26CSEU3625` | Cost/Carbon Calculator & Matplotlib Data Interpretation (`analytics.py`, EL 7), corridor summary statistics, and chart generation. |
+| **Nandini Raj** | `S26CSEU3072` | Problem Decomposition (`EL 3`), 5-Level Decision Tree & Flowcharts (`EL 5`), and technical documentation. |
+| **Aarush K Vats** | `S26CSEU3086` | Automated Unit Test Suite (`test_commutesync.py`), boundary/safety verification, and Milestone 2 Report compilation. |
 
 ---
 
@@ -332,3 +334,4 @@ We hereby declare that the project **CommuteSync – Campus Day-Scholar Commute 
 - **Mohit Kumar** (`S26CSEU3145`) — *Signature*
 - **Shaurya Gautam** (`S26CSEU3625`) — *Signature*
 - **Nandini Raj** (`S26CSEU3072`) — *Signature*
+- **Aarush K Vats** (`S26CSEU3086`) — *Signature*

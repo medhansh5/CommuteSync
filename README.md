@@ -81,3 +81,16 @@ python analytics.py
 
 ### Peak Campus Commute Demand & Seat Utilization
 ![Peak Campus Commute Demand & Seat Utilization](outputs/peak_commute_distribution.png)
+
+
+
+<img width="751" height="322" alt="image" src="https://github.com/user-attachments/assets/0aae4e38-f86b-4b73-b249-3ea4f6cbc727" />
+
+
+<img width="1020" height="158" alt="image" src="https://github.com/user-attachments/assets/1beb8848-acd3-4127-80c6-3335533e07a4" />
+
+
+<img width="1020" height="194" alt="image" src="https://github.com/user-attachments/assets/09ebb07a-88a2-4340-9f88-2043482b5910" />
+
+
+<img width="1020" height="237" alt="image" src="https://github.com/user-attachments/assets/fcb8bd75-146f-42b4-b544-1f729e44e2c5" />
